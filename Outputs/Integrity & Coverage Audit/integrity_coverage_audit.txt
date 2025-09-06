@@ -1,0 +1,18 @@
+=== Integrity & Coverage Audit ===
+Rows: 4,003 | Columns: 24
+
+Unique years: [2012, 2013, 2014, 2015, 2016]
+Unique teams (n=30): ['ARI', 'ATL', 'BAL', 'BOS', 'CHC', 'CHW', 'CIN', 'CLE', 'COL', 'DET', 'HOU', 'KCR', 'LAA', 'LAD', 'MIA', 'MIL', 'MIN', 'NYM', 'NYY', 'OAK', 'PHI', 'PIT', 'SDP', 'SEA', 'SFG', 'STL', 'TBR', 'TEX', 'TOR', 'WSN']
+Primary positions (n=11): ['1B', '2B', '3B', 'C', 'CF', 'DH', 'LF', 'P', 'RF', 'SS', 'UNK']
+Pitcher roles (normalized) (n=4): ['RP', 'SP', 'SP/RP', 'UNK']
+
+Null counts (key columns) saved to: g:\Are MLB Teams Spending Smarter\outputs\Integrity & Coverage Audit\missing_counts_key_columns.csv
+Pitcher-role value counts saved to: g:\Are MLB Teams Spending Smarter\outputs\Integrity & Coverage Audit\pitcher_role_value_counts.csv
+Numeric non-finite audit saved to: g:\Are MLB Teams Spending Smarter\outputs\Integrity & Coverage Audit\numeric_nonfinite_audit.csv
+
+Mismatch A (is_pitcher==1 & primary_position!='P'): 63
+  head -> g:\Are MLB Teams Spending Smarter\outputs\Integrity & Coverage Audit\mismatch_is_pitcher_1_but_pos_not_P_head.csv
+Mismatch B (is_pitcher==0 & primary_position=='P'): 0
+  head -> g:\Are MLB Teams Spending Smarter\outputs\Integrity & Coverage Audit\mismatch_is_pitcher_0_but_pos_P_head.csv
+
+Duplicate player–year–team rows: 0

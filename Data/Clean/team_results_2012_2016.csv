@@ -1,0 +1,151 @@
+yearid,teamid,team_name,lgid,divid,wins,losses,divwin,wcwin,lgwin,wswin,attendance,park,bpf,ppf,team_payroll
+2012,ARI,Arizona Diamondbacks,NL,W,81,81,N,N,N,N,2177617,Chase Field,105,106,73804833
+2012,ATL,Atlanta Braves,NL,E,94,68,N,Y,N,N,2420171,Turner Field,102,101,82829942
+2012,BAL,Baltimore Orioles,AL,E,93,69,N,Y,N,N,2102240,Oriole Park at Camden Yards,102,103,77353999
+2012,BOS,Boston Red Sox,AL,E,69,93,N,N,N,N,3043003,Fenway Park II,106,106,173186617
+2012,CHC,Chicago Cubs,NL,C,61,101,N,N,N,N,2882756,Wrigley Field,98,99,88197033
+2012,CHW,Chicago White Sox,AL,C,85,77,N,N,N,N,1965955,U.S. Cellular Field,106,106,96919500
+2012,CIN,Cincinnati Reds,NL,C,97,65,Y,N,N,N,2347251,Great American Ball Park,107,107,82203616
+2012,CLE,Cleveland Indians,AL,C,68,94,N,N,N,N,1603596,Progressive Field,93,95,78430300
+2012,COL,Colorado Rockies,NL,W,64,98,N,N,N,N,2630458,Coors Field,120,121,78069571
+2012,DET,Detroit Tigers,AL,C,88,74,Y,N,Y,N,3028033,Comerica Park,104,103,132300000
+2012,HOU,Houston Astros,NL,C,55,107,N,N,N,N,1607733,Minute Maid Park,99,101,60651000
+2012,KCR,Kansas City Royals,AL,C,72,90,N,N,N,N,1739859,Kauffman Stadium,100,100,60916225
+2012,LAA,Los Angeles Angels of Anaheim,AL,W,89,73,N,N,N,N,3061770,Angel Stadium of Anaheim,92,92,154485166
+2012,LAD,Los Angeles Dodgers,NL,W,86,76,N,N,N,N,3324246,Dodger Stadium,96,96,95143575
+2012,MIA,Miami Marlins,NL,E,69,93,N,N,N,N,2219444,Marlins Park,100,100,118078000
+2012,MIL,Milwaukee Brewers,NL,C,83,79,N,N,N,N,2831385,Miller Park,104,104,97653944
+2012,MIN,Minnesota Twins,AL,C,66,96,N,N,N,N,2776354,Target Field,97,99,94085000
+2012,NYM,New York Mets,NL,E,74,88,N,N,N,N,2242803,Citi Field,96,97,93353983
+2012,NYY,New York Yankees,AL,E,95,67,Y,N,N,N,3542406,Yankee Stadium III,103,102,196522289
+2012,OAK,Oakland Athletics,AL,W,94,68,Y,N,N,N,1679013,O.co Coliseum,97,97,55372500
+2012,PHI,Philadelphia Phillies,NL,E,81,81,N,N,N,N,3565718,Citizens Bank Park,102,101,174538938
+2012,PIT,Pittsburgh Pirates,NL,C,79,83,N,N,N,N,2091918,PNC Park,93,94,62951999
+2012,SDP,San Diego Padres,NL,W,76,86,N,N,N,N,2123721,Petco Park,92,92,55244700
+2012,SEA,Seattle Mariners,AL,W,75,87,N,N,N,N,1721920,Safeco Field,90,91,81978100
+2012,SFG,San Francisco Giants,NL,W,94,68,Y,N,Y,Y,3377371,AT&T Park,88,88,117620683
+2012,STL,St. Louis Cardinals,NL,C,88,74,N,Y,N,N,3262109,Busch Stadium III,98,97,110300862
+2012,TBR,Tampa Bay Rays,AL,E,90,72,N,N,N,N,1559681,Tropicana Field,94,93,64173500
+2012,TEX,Texas Rangers,AL,W,93,69,N,Y,N,N,3460280,Rangers Ballpark in Arlington,112,111,120510974
+2012,TOR,Toronto Blue Jays,AL,E,73,89,N,N,N,N,2099663,Rogers Centre,103,104,75009200
+2012,WSN,Washington Nationals,NL,E,98,64,Y,N,N,N,2370794,Nationals Park,99,101,80855143
+2013,ARI,Arizona Diamondbacks,NL,W,81,81,N,N,N,N,2134795,Chase Field,102,102,90132000
+2013,ATL,Atlanta Braves,NL,E,96,66,Y,N,N,N,2548679,Turner Field,104,103,87871525
+2013,BAL,Baltimore Orioles,AL,E,85,77,N,N,N,N,2357561,Oriole Park at Camden Yards,106,105,84393333
+2013,BOS,Boston Red Sox,AL,E,97,65,Y,N,Y,Y,2833333,Fenway Park II,102,102,151530000
+2013,CHC,Chicago Cubs,NL,C,66,96,N,N,N,N,2642682,Wrigley Field,104,105,100567726
+2013,CHW,Chicago White Sox,AL,C,63,99,N,N,N,N,1768413,U.S. Cellular Field,107,107,120065277
+2013,CIN,Cincinnati Reds,NL,C,90,72,N,Y,N,N,2534369,Great American Ball Park,103,102,106404462
+2013,CLE,Cleveland Indians,AL,C,92,70,N,Y,N,N,1572926,Progressive Field,93,94,75771800
+2013,COL,Colorado Rockies,NL,W,74,88,N,N,N,N,2793828,Coors Field,117,118,74409071
+2013,DET,Detroit Tigers,AL,C,93,69,Y,N,N,N,3083397,Comerica Park,106,105,145989500
+2013,HOU,Houston Astros,AL,W,51,111,N,N,N,N,1651883,Minute Maid Park,99,101,17890700
+2013,KCR,Kansas City Royals,AL,C,86,76,N,N,N,N,1750754,Kauffman Stadium,103,103,80091725
+2013,LAA,Los Angeles Angels of Anaheim,AL,W,78,84,N,N,N,N,3019505,Angel Stadium of Anaheim,94,94,124174750
+2013,LAD,Los Angeles Dodgers,NL,W,92,70,Y,N,N,N,3743527,Dodger Stadium,95,95,223362196
+2013,MIA,Miami Marlins,NL,E,62,100,N,N,N,N,1586322,Marlins Park,102,103,33601900
+2013,MIL,Milwaukee Brewers,NL,C,74,88,N,N,N,N,2531105,Miller Park,105,105,76947033
+2013,MIN,Minnesota Twins,AL,C,66,96,N,N,N,N,2477644,Target Field,99,101,75337500
+2013,NYM,New York Mets,NL,E,74,88,N,N,N,N,2135657,Citi Field,94,95,49448346
+2013,NYY,New York Yankees,AL,E,85,77,N,N,N,N,3279589,Yankee Stadium III,102,101,231978886
+2013,OAK,Oakland Athletics,AL,W,96,66,Y,N,N,N,1809302,O.co Coliseum,95,93,60132500
+2013,PHI,Philadelphia Phillies,NL,E,73,89,N,N,N,N,3012403,Citizens Bank Park,101,102,169863189
+2013,PIT,Pittsburgh Pirates,NL,C,94,68,N,Y,N,N,2256862,PNC Park,94,94,77062000
+2013,SDP,San Diego Padres,NL,W,76,86,N,N,N,N,2166691,Petco Park,91,91,65585500
+2013,SEA,Seattle Mariners,AL,W,71,91,N,N,N,N,1761546,Safeco Field,92,92,74005043
+2013,SFG,San Francisco Giants,NL,W,76,86,N,N,N,N,3326796,AT&T Park,90,89,140180334
+2013,STL,St. Louis Cardinals,NL,C,97,65,Y,N,Y,N,3369769,Busch Stadium III,99,97,92260110
+2013,TBR,Tampa Bay Rays,AL,E,92,71,N,Y,N,N,1510300,Tropicana Field,96,95,52955272
+2013,TEX,Texas Rangers,AL,W,91,72,N,N,N,N,3178273,Rangers Ballpark in Arlington,104,103,112522600
+2013,TOR,Toronto Blue Jays,AL,E,74,88,N,N,N,N,2536562,Rogers Centre,102,102,126288100
+2013,WSN,Washington Nationals,NL,E,86,76,N,N,N,N,2652422,Nationals Park,102,101,113703270
+2014,ARI,Arizona Diamondbacks,NL,W,64,98,N,N,N,N,2073730,Chase Field,102,102,97861500
+2014,ATL,Atlanta Braves,NL,E,79,83,N,N,N,N,2354305,Turner Field,99,99,97609000
+2014,BAL,Baltimore Orioles,AL,E,96,66,Y,N,N,N,2464473,Oriole Park at Camden Yards,100,100,103416000
+2014,BOS,Boston Red Sox,AL,E,71,91,N,N,N,N,2956089,Fenway Park II,102,101,139019929
+2014,CHC,Chicago Cubs,NL,C,73,89,N,N,N,N,2652113,Wrigley Field,103,104,65522500
+2014,CHW,Chicago White Sox,AL,C,73,89,N,N,N,N,1650821,U.S. Cellular Field,100,101,81830500
+2014,CIN,Cincinnati Reds,NL,C,76,86,N,N,N,N,2476664,Great American Ball Park,98,98,108217500
+2014,CLE,Cleveland Indians,AL,C,85,77,N,N,N,N,1437393,Progressive Field,97,97,82151899
+2014,COL,Colorado Rockies,NL,W,66,96,N,N,N,N,2680329,Coors Field,115,116,95403500
+2014,DET,Detroit Tigers,AL,C,90,72,Y,N,N,N,2917209,Comerica Park,105,104,152855500
+2014,HOU,Houston Astros,AL,W,70,92,N,N,N,N,1751829,Minute Maid Park,101,102,35116300
+2014,KCR,Kansas City Royals,AL,C,89,73,N,Y,Y,N,1956482,Kauffman Stadium,105,104,74594075
+2014,LAA,Los Angeles Angels of Anaheim,AL,W,98,64,Y,N,N,N,3095935,Angel Stadium of Anaheim,96,95,121988250
+2014,LAD,Los Angeles Dodgers,NL,W,94,68,Y,N,N,N,3782337,Dodger Stadium,96,95,217014600
+2014,MIA,Miami Marlins,NL,E,77,85,N,N,N,N,1732283,Marlins Park,103,104,41836900
+2014,MIL,Milwaukee Brewers,NL,C,82,80,N,N,N,N,2797384,Miller Park,102,103,101217000
+2014,MIN,Minnesota Twins,AL,C,70,92,N,N,N,N,2250606,Target Field,102,103,83762500
+2014,NYM,New York Mets,NL,E,79,83,N,N,N,N,2148808,Citi Field,94,95,85556990
+2014,NYY,New York Yankees,AL,E,84,78,N,N,N,N,3401624,Yankee Stadium III,100,101,197543907
+2014,OAK,Oakland Athletics,AL,W,88,74,N,Y,N,N,2003628,O.co Coliseum,99,97,72408400
+2014,PHI,Philadelphia Phillies,NL,E,73,89,N,N,N,N,2423852,Citizens Bank Park,100,101,180944967
+2014,PIT,Pittsburgh Pirates,NL,C,88,74,N,Y,N,N,2442564,PNC Park,98,97,77178000
+2014,SDP,San Diego Padres,NL,W,77,85,N,N,N,N,2195373,Petco Park,91,91,75685700
+2014,SEA,Seattle Mariners,AL,W,87,75,N,N,N,N,2064334,Safeco Field,95,95,92531100
+2014,SFG,San Francisco Giants,NL,W,88,74,N,Y,Y,Y,3368697,AT&T Park,95,95,163510167
+2014,STL,St. Louis Cardinals,NL,C,90,72,Y,N,N,N,3540649,Busch Stadium III,101,100,120693000
+2014,TBR,Tampa Bay Rays,AL,E,77,85,N,N,N,N,1446464,Tropicana Field,97,97,72689100
+2014,TEX,Texas Rangers,AL,W,67,95,N,N,N,N,2718733,Globe Life Park in Arlington,101,101,112255059
+2014,TOR,Toronto Blue Jays,AL,E,83,79,N,N,N,N,2375525,Rogers Centre,102,102,109920100
+2014,WSN,Washington Nationals,NL,E,96,66,Y,N,N,N,2579389,Nationals Park,104,102,131983680
+2015,ARI,Arizona Diamondbacks,NL,W,79,83,N,N,N,N,2080145,Chase Field,107,106,61834000
+2015,ATL,Atlanta Braves,NL,E,67,95,N,N,N,N,2001392,Turner Field,97,97,71781250
+2015,BAL,Baltimore Orioles,AL,E,81,81,N,N,N,N,2281202,Oriole Park at Camden Yards,103,104,115044833
+2015,BOS,Boston Red Sox,AL,E,78,84,N,N,N,N,2880694,Fenway Park II,104,107,181103400
+2015,CHC,Chicago Cubs,NL,C,97,65,N,Y,N,N,2919122,Wrigley Field,100,100,115879310
+2015,CHW,Chicago White Sox,AL,C,76,86,N,N,N,N,1755810,U.S. Cellular Field,92,93,112373700
+2015,CIN,Cincinnati Reds,NL,C,64,98,N,N,N,N,2419506,Great American Ball Park,101,101,113072286
+2015,CLE,Cleveland Indians,AL,C,81,80,N,N,N,N,1388905,Progressive Field,106,106,87663766
+2015,COL,Colorado Rockies,NL,W,68,94,N,N,N,N,2506789,Coors Field,119,118,95688600
+2015,DET,Detroit Tigers,AL,C,74,87,N,N,N,N,2726048,Comerica Park,97,98,172284750
+2015,HOU,Houston Astros,AL,W,86,76,N,Y,N,N,2153585,Minute Maid Park,97,99,72256200
+2015,KCR,Kansas City Royals,AL,C,95,67,Y,N,Y,Y,2708549,Kauffman Stadium,104,103,112107025
+2015,LAA,Los Angeles Angels of Anaheim,AL,W,85,77,N,N,N,N,3012765,Angel Stadium of Anaheim,94,95,120005415
+2015,LAD,Los Angeles Dodgers,NL,W,92,70,Y,N,N,N,3764815,Dodger Stadium,101,98,215792000
+2015,MIA,Miami Marlins,NL,E,71,91,N,N,N,N,1752235,Marlins Park,98,97,68056500
+2015,MIL,Milwaukee Brewers,NL,C,68,94,N,N,N,N,2542558,Miller Park,101,101,100850000
+2015,MIN,Minnesota Twins,AL,C,83,79,N,N,N,N,2220054,Target Field,103,104,107755000
+2015,NYM,New York Mets,NL,E,90,72,Y,N,Y,N,2569753,Citi Field,94,92,96766683
+2015,NYY,New York Yankees,AL,E,87,75,N,Y,N,N,3193795,Yankee Stadium III,99,101,212751957
+2015,OAK,Oakland Athletics,AL,W,68,94,N,N,N,N,1768175,O.co Coliseum,97,98,79053501
+2015,PHI,Philadelphia Phillies,NL,E,63,99,N,N,N,N,1831080,Citizens Bank Park,98,98,111693000
+2015,PIT,Pittsburgh Pirates,NL,C,98,64,N,Y,N,N,2498596,PNC Park,99,97,88892499
+2015,SDP,San Diego Padres,NL,W,74,88,N,N,N,N,2459742,Petco Park,98,97,118441300
+2015,SEA,Seattle Mariners,AL,W,76,86,N,N,N,N,2193581,Safeco Field,92,94,122208700
+2015,SFG,San Francisco Giants,NL,W,84,78,N,N,N,N,3375882,AT&T Park,99,97,164701500
+2015,STL,St. Louis Cardinals,NL,C,100,62,Y,N,N,N,3520889,Busch Stadium III,102,101,119241500
+2015,TBR,Tampa Bay Rays,AL,E,80,82,N,N,N,N,1287054,Tropicana Field,100,102,64521233
+2015,TEX,Texas Rangers,AL,W,88,74,Y,N,N,N,2491875,Globe Life Park in Arlington,102,105,143742789
+2015,TOR,Toronto Blue Jays,AL,E,93,69,Y,N,N,N,2794891,Rogers Centre,99,98,112992400
+2015,WSN,Washington Nationals,NL,E,83,79,N,N,N,N,2619843,Nationals Park,102,99,155587472
+2016,ARI,Arizona Diamondbacks,NL,W,69,93,N,N,N,N,2036216,Chase Field,107,108,87439063
+2016,ATL,Atlanta Braves,NL,E,68,93,N,N,N,N,2020914,Turner Field,102,104,68498291
+2016,BAL,Baltimore Orioles,AL,E,89,73,N,Y,N,N,2172344,Oriole Park at Camden Yards,101,101,161863456
+2016,BOS,Boston Red Sox,AL,E,93,69,Y,N,N,N,2955434,Fenway Park II,108,106,188545761
+2016,CHC,Chicago Cubs,NL,C,103,58,Y,N,Y,Y,3232420,Wrigley Field,95,93,154067668
+2016,CHW,Chicago White Sox,AL,C,78,84,N,N,N,N,1746293,U.S. Cellular Field,96,97,112998667
+2016,CIN,Cincinnati Reds,NL,C,68,94,N,N,N,N,1894085,Great American Ball Park,99,100,88940059
+2016,CLE,Cleveland Indians,AL,C,94,67,Y,N,Y,N,1591667,Progressive Field,110,109,74311900
+2016,COL,Colorado Rockies,NL,W,75,87,N,N,N,N,2602524,Coors Field,117,117,112645071
+2016,DET,Detroit Tigers,AL,C,86,75,N,N,N,N,2493859,Comerica Park,101,101,194876481
+2016,HOU,Houston Astros,AL,W,84,78,N,N,N,N,2306623,Minute Maid Park,90,89,94893700
+2016,KCR,Kansas City Royals,AL,C,81,81,N,N,N,N,2557712,Kauffman Stadium,105,106,131487125
+2016,LAA,Los Angeles Angels of Anaheim,AL,W,74,88,N,N,N,N,3016142,Angel Stadium of Anaheim,95,95,137251333
+2016,LAD,Los Angeles Dodgers,NL,W,91,71,Y,N,N,N,3703312,Dodger Stadium,93,92,221288380
+2016,MIA,Miami Marlins,NL,E,79,82,N,N,N,N,1712417,Marlins Park,93,93,77314202
+2016,MIL,Milwaukee Brewers,NL,C,73,89,N,N,N,N,2314614,Miller Park,99,99,68775237
+2016,MIN,Minnesota Twins,AL,C,59,103,N,N,N,N,1963912,Target Field,96,98,102583200
+2016,NYM,New York Mets,NL,E,87,75,N,Y,N,N,2789602,Citi Field,102,102,133889129
+2016,NYY,New York Yankees,AL,E,84,78,N,N,N,N,3063405,Yankee Stadium III,105,105,222997792
+2016,OAK,Oakland Athletics,AL,W,69,93,N,N,N,N,1521506,O.co Coliseum,90,91,86806234
+2016,PHI,Philadelphia Phillies,NL,E,71,91,N,N,N,N,1915144,Citizens Bank Park,91,93,58980000
+2016,PIT,Pittsburgh Pirates,NL,C,78,83,N,N,N,N,2249201,PNC Park,100,101,103778833
+2016,SDP,San Diego Padres,NL,W,68,94,N,N,N,N,2351422,Petco Park,99,99,101424814
+2016,SEA,Seattle Mariners,AL,W,86,76,N,N,N,N,2267928,Safeco Field,98,97,135683339
+2016,SFG,San Francisco Giants,NL,W,87,75,N,Y,N,N,3365256,AT&T Park,103,102,172253778
+2016,STL,St. Louis Cardinals,NL,C,86,76,N,N,N,N,3444490,Busch Stadium III,100,99,143053500
+2016,TBR,Tampa Bay Rays,AL,E,68,94,N,N,N,N,1286163,Tropicana Field,93,94,57097310
+2016,TEX,Texas Rangers,AL,W,95,67,Y,N,N,N,2710402,Globe Life Park in Arlington,106,105,176038723
+2016,TOR,Toronto Blue Jays,AL,E,89,73,N,Y,N,N,3392099,Rogers Centre,111,110,138701700
+2016,WSN,Washington Nationals,NL,E,95,67,Y,N,N,N,2481938,Nationals Park,100,98,141652646

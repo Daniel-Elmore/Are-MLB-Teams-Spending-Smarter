@@ -1,0 +1,21 @@
+yearid,tier,rank_within_tier,playerid,player_full_name,teamid,primary_position,player_age,salary,salary_m,war,war_per_m,war_per_m_plus
+2012,Top10 (war_per_m),1,poseybu01,"Posey, Buster",SFG,C,25,615000.0,0.62,8.83,14.357723577235772,1758.9678402660538
+2012,Top10 (war_per_m),2,stantmi03,"Stanton, Giancarlo",MIA,RF,22,480000.0,0.48,5.175,10.78125,1320.8132839342086
+2012,Top10 (war_per_m),3,salech01,"Sale, Chris",CHW,P,23,500000.0,0.5,5.336666667,10.673333334,1307.592389695536
+2012,Top10 (war_per_m),4,jacksau01,"Jackson, Austin",DET,CF,25,500000.0,0.5,5.29,10.58,1296.1581026341032
+2012,Top10 (war_per_m),5,mccutan01,"McCutchen, Andrew",PIT,CF,25,708333.0,0.71,7.12,10.051769436126794,1231.444461289752
+2012,Top10 (war_per_m),6,heywaja01,"Heyward, Jason",ATL,RF,22,565000.0,0.56,5.405,9.56637168141593,1171.9782767180236
+2012,Top10 (war_per_m),7,lucrojo01,"Lucroy, Jonathan",MIL,C,26,492000.0,0.49,4.65,9.451219512195124,1157.8709594050329
+2012,Top10 (war_per_m),8,medlekr01,"Medlen, Kris",ATL,P,26,490000.0,0.49,4.496666667,9.176870748979592,1124.260432714158
+2012,Top10 (war_per_m),9,wietema01,"Wieters, Matt",BAL,C,26,500000.0,0.5,4.28,8.56,1048.6874630007492
+2012,Top10 (war_per_m),10,reddijo01,"Reddick, Josh",OAK,RF,25,485000.0,0.48,4.14,8.536082474226804,1045.757321712858
+2012,Bottom10 (war_per_m),1,mathejo02,"Mather, Joe",CHC,CF,29,490000.0,0.49,-1.571666667,-3.207482993877551,-392.94943965741777
+2012,Bottom10 (war_per_m),2,coghlch01,"Coghlan, Chris",MIA,LF,27,500000.0,0.5,-1.455,-2.91,-356.5047333331986
+2012,Bottom10 (war_per_m),3,gordode01,"Strange-Gordon, Dee",LAD,SS,24,485000.0,0.48,-1.245,-2.5670103092783507,-314.4849916745189
+2012,Bottom10 (war_per_m),4,pastoty01,"Pastornicky, Tyler",ATL,SS,22,480000.0,0.48,-1.12,-2.333333333333333,-285.8571744939737
+2012,Bottom10 (war_per_m),5,dolisra01,"Dolis, Rafael",CHC,P,24,480500.0,0.48,-0.933333333,-1.942421088449532,-237.9664302950109
+2012,Bottom10 (war_per_m),6,hayesbr01,"Hayes, Brett",MIA,C,28,480000.0,0.48,-0.93,-1.9375,-237.36354667803167
+2012,Bottom10 (war_per_m),7,kalisry01,"Kalish, Ryan",BOS,CF,24,483000.0,0.48,-0.88,-1.8219461697722568,-223.2070217876636
+2012,Bottom10 (war_per_m),8,dudalu01,"Duda, Lucas",NYM,RF,26,497318.0,0.5,-0.895,-1.7996533405185415,-220.4759224239734
+2012,Bottom10 (war_per_m),9,hosmeer01,"Hosmer, Eric",KCR,1B,22,502500.0,0.5,-0.875,-1.7412935323383087,-213.3262496223684
+2012,Bottom10 (war_per_m),10,clevest01,"Clevenger, Steve",CHC,C,26,480500.0,0.48,-0.82,-1.7065556711758585,-209.07050669099905

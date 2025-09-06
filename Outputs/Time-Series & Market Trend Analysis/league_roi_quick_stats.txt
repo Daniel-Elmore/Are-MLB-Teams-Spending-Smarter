@@ -1,0 +1,35 @@
+=== League ROI Quick Stats (2012–2016) ===
+Years covered: 2012–2016
+
+Mean WAR/$1M by year:
+  - 2012: 0.816
+  - 2013: 0.833
+  - 2014: 0.856
+  - 2015: 0.752
+  - 2016: 0.843
+
+Median WAR/$1M by year:
+  - 2012: 0.261
+  - 2013: 0.238
+  - 2014: 0.206
+  - 2015: 0.182
+  - 2016: 0.212
+
+Mean ROI+ (index) by year:
+  - 2012: 100.000
+  - 2013: 100.000
+  - 2014: 100.000
+  - 2015: 100.000
+  - 2016: 100.000
+
+Median ROI+ (index) by year:
+  - 2012: 32.025
+  - 2013: 28.593
+  - 2014: 24.084
+  - 2015: 24.249
+  - 2016: 25.084
+
+Notes:
+  - WAR/$1M uses player-season WAR normalized to 162 games.
+  - ROI+ is indexed to league-year (100 ≈ average).
+  - Values rounded to 3 decimals for readability.

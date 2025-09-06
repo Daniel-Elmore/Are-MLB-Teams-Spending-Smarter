@@ -1,0 +1,5 @@
+metric,count,mean,std,skew,kurtosis_excess,kurtosis_pearson
+war_per_m,4003,0.82,1.978,2.903,11.495,14.495
+war_per_m_plus,4003,100.0,241.264,2.912,11.564,14.564
+salary_raw,4003,3948941.301,5228887.157,2.027,4.075,7.075
+log_salary,4003,14.405,1.25,0.44,-1.209,1.791

@@ -1,0 +1,8 @@
+# Ignore raw datasets
+Data/Raw/
+
+# Ignore fonts
+Fonts/
+
+# Ignore Jupyter notebook checkpoints
+*.ipynb_checkpoints/

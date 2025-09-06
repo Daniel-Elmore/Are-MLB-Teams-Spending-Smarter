@@ -1,0 +1,8 @@
+column,nonfinite_total,pos_inf,neg_inf,count
+war,0,0,0,4003
+salary,0,0,0,4003
+war_per_m,0,0,0,4003
+war_per_m_plus,0,0,0,4003
+war_per_m_z,0,0,0,4003
+player_age,0,0,0,4003
+team_payroll,0,0,0,4003

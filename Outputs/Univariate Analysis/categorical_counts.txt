@@ -1,0 +1,52 @@
+Primary positions:
+1B      248
+2B      242
+3B      243
+C       319
+CF      217
+DH       79
+LF      287
+P      1934
+RF      221
+SS      209
+UNK       4
+
+Teams:
+ARI    137
+ATL    126
+BAL    138
+BOS    148
+CHC    131
+CHW    127
+CIN    132
+CLE    136
+COL    132
+DET    129
+HOU    120
+KCR    134
+LAA    131
+LAD    154
+MIA    125
+MIL    134
+MIN    128
+NYM    133
+NYY    130
+OAK    135
+PHI    137
+PIT    138
+SDP    136
+SEA    127
+SFG    135
+STL    135
+TBR    131
+TEX    135
+TOR    131
+WSN    138
+
+Pitcher roles:
+NA       2006
+RP       1083
+SP        789
+SP/RP      66
+UNK        59
+

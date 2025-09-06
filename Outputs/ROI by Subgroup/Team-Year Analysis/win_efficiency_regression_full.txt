@@ -1,0 +1,14 @@
+=== Linear Regression (Wins ~ WAR/$1M) ===
+Slope: 32.3220
+Intercept: 70.8682
+R^2: 0.1468
+P-value: 1.3008e-06
+Std. Err.: 6.4046
+
+=== Logarithmic Regression (Wins ~ log(WAR/$1M)) ===
+a (log coef): 10.2580
+b (intercept): 93.7684
+R^2: 0.1577
+Std. Error Matrix:
+[[3.79814096 4.73506295]
+ [4.73506295 6.57191395]]

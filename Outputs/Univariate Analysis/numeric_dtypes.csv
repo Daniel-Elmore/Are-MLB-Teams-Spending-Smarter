@@ -1,0 +1,7 @@
+,dtype
+war,float64
+salary,float64
+war_per_m,float64
+war_per_m_plus,float64
+salary_decile,Int64
+player_age,Int64

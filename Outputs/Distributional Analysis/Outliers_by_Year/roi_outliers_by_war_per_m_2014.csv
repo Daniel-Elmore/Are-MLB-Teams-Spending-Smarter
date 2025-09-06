@@ -1,0 +1,21 @@
+yearid,tier,rank_within_tier,playerid,player_full_name,teamid,primary_position,player_age,salary,salary_m,war,war_per_m,war_per_m_plus
+2014,Top10 (war_per_m),1,klubeco01,"Kluber, Corey",CLE,P,28,514000.0,0.51,7.448333333,14.490920881322957,1692.12161035142
+2014,Top10 (war_per_m),2,donaljo02,"Donaldson, Josh",OAK,3B,28,500000.0,0.5,6.32,12.64,1475.987435857788
+2014,Top10 (war_per_m),3,arrieja01,"Arrieta, Jake",CHC,P,28,500000.0,0.5,5.465,10.93,1276.308755848546
+2014,Top10 (war_per_m),4,seageky01,"Seager, Kyle",SEA,3B,26,540100.0,0.54,5.76,10.66469172375486,1245.3284012309105
+2014,Top10 (war_per_m),5,harrijo05,"Harrison, Josh",PIT,3B,26,513000.0,0.51,5.21,10.155945419103311,1185.921506159331
+2014,Top10 (war_per_m),6,doziebr01,"Dozier, Brian",MIN,2B,27,540000.0,0.54,4.99,9.24074074074074,1079.051996151307
+2014,Top10 (war_per_m),7,martest01,"Marte, Starling",PIT,LF,25,500000.0,0.5,4.5,9.0,1050.9404211012732
+2014,Top10 (war_per_m),8,ozunama01,"Ozuna, Marcell",MIA,CF,23,505000.0,0.5,4.425,8.762376237623762,1023.1928192240116
+2014,Top10 (war_per_m),9,eatonad02,"Eaton, Adam",CHW,CF,25,511000.0,0.51,4.47,8.747553816046967,1021.4619878936054
+2014,Top10 (war_per_m),10,mesorde01,"Mesoraco, Devin",CIN,C,26,525000.0,0.52,4.53,8.628571428571428,1007.5682767383636
+2014,Bottom10 (war_per_m),1,choicmi01,"Choice, Michael",TEX,LF,24,502000.0,0.5,-1.975,-3.9342629482071714,-459.4084399457756
+2014,Bottom10 (war_per_m),2,culbech01,"Culberson, Charlie",COL,3B,25,500000.0,0.5,-1.285,-2.57,-300.1018758033635
+2014,Bottom10 (war_per_m),3,dominma01,"Dominguez, Matt",HOU,3B,24,510100.0,0.51,-1.205,-2.362281905508724,-275.84639339280625
+2014,Bottom10 (war_per_m),4,rossro01,"Ross, Robbie",TEX,P,25,512745.0,0.51,-1.208333333,-2.356597008259466,-275.182561358467
+2014,Bottom10 (war_per_m),5,browndo01,"Brown, Domonic",PHI,LF,26,550000.0,0.55,-1.2,-2.1818181818181817,-254.77343541849044
+2014,Bottom10 (war_per_m),6,cruzto03,"Cruz, Tony",STL,C,27,521000.0,0.52,-1.125,-2.1593090211132435,-252.1450146596144
+2014,Bottom10 (war_per_m),7,garcile02,"Garcia, Leury",CHW,3B,23,505500.0,0.51,-1.085,-2.146389713155292,-250.6364121100959
+2014,Bottom10 (war_per_m),8,middlwi01,"Middlebrooks, Will",BOS,3B,25,540000.0,0.54,-1.15,-2.1296296296296293,-248.67931775030124
+2014,Bottom10 (war_per_m),9,siegrke01,"Siegrist, Kevin",STL,P,24,505000.0,0.5,-0.916666667,-1.8151815188118807,-211.96084775060075
+2014,Bottom10 (war_per_m),10,holadbr01,"Holaday, Bryan",DET,C,26,502000.0,0.5,-0.875,-1.7430278884462151,-203.53538478610312

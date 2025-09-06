@@ -1,0 +1,4 @@
+war_per_m: skew=2.90 (right-tailed), kurtosis_excess=11.49 (heavy-tailed)
+war_per_m_plus: skew=2.91 (right-tailed), kurtosis_excess=11.56 (heavy-tailed)
+salary_raw: skew=2.03 (right-tailed), kurtosis_excess=4.08 (heavy-tailed)
+log_salary: skew=0.44 (near-symmetric), kurtosis_excess=-1.21 (light-tailed)
